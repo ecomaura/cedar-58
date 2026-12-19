@@ -1,4 +1,4 @@
-/* CEDAR-58 · v1.0.0 */
+/* CEDAR-58 · v1.0.1 */
 (()=>{
 document.documentElement.classList.add('js');
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
@@ -112,5 +112,11 @@ if(page==='checkout'){const sm=$('#sum'),f=$('#cof');
  f&&f.addEventListener('submit',e=>{e.preventDefault();const T=tot(),id='C58-'+Math.random().toString(36).slice(2,8).toUpperCase(),nm=f.name.value.split(' ')[0];cart=[];saveCart();
   $('#cobox').innerHTML=`<div class="ok">${ic('check')}<h2>Order placed</h2><p>Thanks, ${nm}. Your order <b>${id}</b> for ${inr(T.t)} is confirmed. This is a demo, so no payment was taken and nothing will ship.</p><a class="btn dk" href="shop.html">Keep shopping</a></div>`;scrollTo({top:0,behavior:'smooth'})})}
 $$('[data-demo]').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();toast(f.dataset.demo);f.reset()}));
+$$('.track').forEach(t=>{const h=t.closest('.wrap')?.querySelector('.sh');if(!h)return;const lk=$('.lk',h),rt=document.createElement('div');rt.className='rt';
+ const nv=document.createElement('div');nv.className='tnav';nv.innerHTML=`<button aria-label="Scroll left">${ic('prev')}</button><button aria-label="Scroll right">${ic('arrow')}</button>`;
+ lk?(lk.replaceWith(rt),rt.append(lk,nv)):h.append(nv);
+ const [a,b]=$$('button',nv),st=()=>{a.disabled=t.scrollLeft<4;b.disabled=t.scrollLeft+t.clientWidth>=t.scrollWidth-4};
+ const by=d=>t.scrollBy({left:d*Math.max(240,t.clientWidth*.8),behavior:'smooth'});a.onclick=()=>by(-1);b.onclick=()=>by(1);
+ t.addEventListener('scroll',st,{passive:true});addEventListener('resize',st);st();setTimeout(st,400)});
 paint();reveal();
 })();
