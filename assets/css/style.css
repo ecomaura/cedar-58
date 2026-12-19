@@ -1,4 +1,4 @@
-/* CEDAR-58 · v1.0.1 */
+/* CEDAR-58 · v1.0.2 */
 :root{--ink:#0a0a0a;--paper:#f3f0ea;--y:#f2b705;--g:#6b6b6b;--line:#d9d4c8;--ease:cubic-bezier(.2,.7,.2,1);--d:'Anton','Bebas Neue',Impact,sans-serif;--m:'Permanent Marker','Brush Script MT',cursive}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;min-width:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
@@ -281,3 +281,9 @@ body.cart-open .cart{transform:none}
 .tnav button:active:not(:disabled){transform:scale(.92)}
 .tnav button:disabled{opacity:.3;cursor:default}
 .js .track [data-rv]{transform:none}
+
+.hd-in{height:76px}.hd.sc .hd-in{height:62px}
+.hd .logo img,.nl{width:60px;height:60px;border-radius:50%;transition:width .3s,height .3s,transform .4s var(--ease)}
+.hd.sc .logo img{width:48px;height:48px}
+.hd .logo:hover img{transform:rotate(-8deg) scale(1.06)}
+@media(max-width:899px){.hd .logo img{width:54px;height:54px}.hd.sc .logo img{width:46px;height:46px}.nl{width:52px;height:52px}}

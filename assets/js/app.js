@@ -1,4 +1,4 @@
-/* CEDAR-58 · v1.0.1 */
+/* CEDAR-58 · v1.0.2 */
 (()=>{
 document.documentElement.classList.add('js');
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
