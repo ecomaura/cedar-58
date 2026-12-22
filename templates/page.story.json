@@ -1,0 +1,51 @@
+{
+  "sections": {
+    "image-with-text-0": {
+      "type": "image-with-text",
+      "settings": {
+        "image_url": "https://images.pexels.com/photos/32414872/pexels-photo-32414872.jpeg?auto=compress&cs=tinysrgb&w=1400",
+        "title": "Built on habits, not hype",
+        "text": "<p>CEDAR-58 started with a simple idea: clothing can carry a message you actually live by.</p><p>Everything is printed on demand, so every tee is made for someone, not for a warehouse shelf.</p>",
+        "button": "Shop the tees"
+      }
+    },
+    "cards-1": {
+      "type": "cards",
+      "settings": {
+        "title": "What we stand for"
+      },
+      "blocks": {
+        "b0": {
+          "type": "card",
+          "settings": {
+            "title": "Consistency",
+            "text": "Small effort, every day, beats a burst once a month."
+          }
+        },
+        "b1": {
+          "type": "card",
+          "settings": {
+            "title": "Less waste",
+            "text": "Print on demand means we only make what you order."
+          }
+        },
+        "b2": {
+          "type": "card",
+          "settings": {
+            "title": "Quality first",
+            "text": "Premium fabric and prints that last wash after wash."
+          }
+        }
+      },
+      "block_order": [
+        "b0",
+        "b1",
+        "b2"
+      ]
+    }
+  },
+  "order": [
+    "image-with-text-0",
+    "cards-1"
+  ]
+}

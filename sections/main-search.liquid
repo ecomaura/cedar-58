@@ -1,0 +1,8 @@
+<section class="ph-h"><div class="wrap"><h1>Search</h1></div></section><section class="sec" style="padding-top:28px"><div class="wrap"><form class="nf" action="{{ routes.search_url }}"><input type="search" name="q" value="{{ search.terms | escape }}" placeholder="Search tees" aria-label="Search"><input type="hidden" name="type" value="product"><button class="btn dk">Search</button></form>
+{% if search.performed %}{% paginate search.results by 24 %}<p class="cn">{{ search.results_count }} results</p><div class="grid">{% for r in search.results %}{% if r.object_type == 'product' %}{% render 'product-card', product: r %}{% else %}<a href="{{ r.url }}">{{ r.title }}</a>{% endif %}{% endfor %}</div>{% if paginate.pages > 1 %}<div class="pager">{% if paginate.previous %}<a class="btn" href="{{ paginate.previous.url }}">Previous</a>{% endif %}{% if paginate.next %}<a class="btn" href="{{ paginate.next.url }}">Next</a>{% endif %}</div>{% endif %}{% endpaginate %}{% endif %}</div></section>
+{% schema %}
+{
+ "name": "Main search",
+ "settings": []
+}
+{% endschema %}

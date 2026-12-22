@@ -1,0 +1,10 @@
+<section class="ph-h"><div class="wrap"><h1>{{ collection.title }}</h1><div>{{ collection.description }}</div></div></section>
+<section class="sec" style="padding-top:28px"><div class="wrap">{% paginate collection.products by 24 %}<div class="bar"><div class="chips"><a class="chip" href="{{ routes.all_products_collection_url }}" style="display:grid;place-items:center">All</a>{% assign hs = 'motivation,drops,minimal,attitude' | split: ',' %}{% for h in hs %}{% assign c = collections[h] %}{% if c != blank %}<a class="chip{% if collection.handle == h %} on{% endif %}" href="{{ c.url }}" style="display:grid;place-items:center">{{ c.title }}</a>{% endif %}{% endfor %}</div>
+<div class="tools"><select data-sort aria-label="Sort">{% assign cur = collection.sort_by | default: collection.default_sort_by %}{% for o in collection.sort_options %}<option value="{{ o.value }}"{% if o.value == cur %} selected{% endif %}>{{ o.name }}</option>{% endfor %}</select></div></div>
+<p class="cn">{{ collection.products_count }} products</p><div class="grid">{% for product in collection.products %}{% render 'product-card', product: product %}{% else %}<p class="empty">No products here yet.</p>{% endfor %}</div>{% if paginate.pages > 1 %}<div class="pager">{% if paginate.previous %}<a class="btn" href="{{ paginate.previous.url }}">Previous</a>{% endif %}{% if paginate.next %}<a class="btn" href="{{ paginate.next.url }}">Next</a>{% endif %}</div>{% endif %}{% endpaginate %}</div></section>
+{% schema %}
+{
+ "name": "Main collection",
+ "settings": []
+}
+{% endschema %}

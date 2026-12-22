@@ -1,0 +1,53 @@
+<section class="sec"><div class="wrap"><div class="sh"><h2>{{ section.settings.title }}</h2><a class="lk" href="{{ routes.collections_url }}">All collections {% render 'icon', name: 'arrow' %}</a></div><div class="cols">{% for b in section.blocks %}{% assign c = collections[b.settings.handle] %}{% assign u = c.url | default: routes.all_products_collection_url %}{% assign img = b.settings.image | default: c.image %}{% render 'collection-card', url: u, image: img, fallback: b.settings.fallback, title: b.settings.title, sub: b.settings.sub %}{% endfor %}</div></div></section>
+{% schema %}
+{
+ "name": "Collection tiles",
+ "settings": [
+  {
+   "type": "text",
+   "id": "title",
+   "label": "Title",
+   "default": "Shop by collection"
+  }
+ ],
+ "presets": [
+  {
+   "name": "Collection tiles"
+  }
+ ],
+ "blocks": [
+  {
+   "type": "tile",
+   "name": "Tile",
+   "settings": [
+    {
+     "type": "text",
+     "id": "handle",
+     "label": "Collection handle"
+    },
+    {
+     "type": "text",
+     "id": "title",
+     "label": "Title",
+     "default": "Collection"
+    },
+    {
+     "type": "text",
+     "id": "sub",
+     "label": "Subtitle"
+    },
+    {
+     "type": "image_picker",
+     "id": "image",
+     "label": "Image"
+    },
+    {
+     "type": "text",
+     "id": "fallback",
+     "label": "Fallback theme asset"
+    }
+   ]
+  }
+ ]
+}
+{% endschema %}

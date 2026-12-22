@@ -1,0 +1,58 @@
+<div class="trust"><div class="wrap"><ul>{% for b in section.blocks %}<li {{ b.shopify_attributes }}><svg class="i" aria-hidden="true"><use href="#i-{{ b.settings.icon }}"/></svg><span>{{ b.settings.text }}</span></li>{% endfor %}</ul></div></div>
+{% schema %}
+{
+ "name": "Trust bar",
+ "settings": [],
+ "presets": [
+  {
+   "name": "Trust bar"
+  }
+ ],
+ "blocks": [
+  {
+   "type": "item",
+   "name": "Item",
+   "settings": [
+    {
+     "type": "select",
+     "id": "icon",
+     "label": "Icon",
+     "options": [
+      {
+       "value": "tee",
+       "label": "tee"
+      },
+      {
+       "value": "leaf",
+       "label": "leaf"
+      },
+      {
+       "value": "truck",
+       "label": "truck"
+      },
+      {
+       "value": "inf",
+       "label": "inf"
+      },
+      {
+       "value": "shield",
+       "label": "shield"
+      },
+      {
+       "value": "bolt",
+       "label": "bolt"
+      }
+     ],
+     "default": "tee"
+    },
+    {
+     "type": "text",
+     "id": "text",
+     "label": "Text",
+     "default": "Print on demand"
+    }
+   ]
+  }
+ ]
+}
+{% endschema %}

@@ -1,0 +1,6 @@
+{% if cart.item_count == 0 %}
+<div class="ce">{% render 'icon', name: 'bag' %}<p>Your cart is empty.</p><a class="btn dk" href="{{ routes.all_products_collection_url }}">Start shopping</a></div>
+{% else %}{% for item in cart.items %}
+<div class="ci"><a href="{{ item.url }}">{% if item.image %}<img width="76" height="96" src="{{ item.image | image_url: width: 200 }}" alt="{{ item.title | escape }}">{% endif %}</a><div><h4>{{ item.product.title }}</h4><small>{% unless item.product.has_only_default_variant %}{{ item.variant.title }} · {% endunless %}{{ item.final_price | money }}</small>
+<div class="cr"><div class="qt"><button data-line="{{ forloop.index }}" data-qty="{{ item.quantity | minus: 1 }}" aria-label="Decrease quantity">{% render 'icon', name: 'minus' %}</button><b>{{ item.quantity }}</b><button data-line="{{ forloop.index }}" data-qty="{{ item.quantity | plus: 1 }}" aria-label="Increase quantity">{% render 'icon', name: 'plus' %}</button></div><b>{{ item.final_line_price | money }}</b><button class="rm" data-line="{{ forloop.index }}" data-qty="0" aria-label="Remove">{% render 'icon', name: 'trash' %}</button></div></div></div>
+{% endfor %}{% endif %}

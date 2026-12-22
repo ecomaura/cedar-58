@@ -1,0 +1,19 @@
+{% assign words = section.settings.words | split: ',' %}<div class="mq" aria-hidden="true"><div>{% for n in (1..6) %}{% for x in words %}<span>{{ x | strip }}</span>{% endfor %}{% endfor %}</div></div>
+{% schema %}
+{
+ "name": "Marquee",
+ "settings": [
+  {
+   "type": "text",
+   "id": "words",
+   "label": "Words",
+   "default": "Motivation,Discipline,Growth,Consistency,Focus"
+  }
+ ],
+ "presets": [
+  {
+   "name": "Marquee"
+  }
+ ]
+}
+{% endschema %}

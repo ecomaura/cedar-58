@@ -1,0 +1,1 @@
+<a class="col" href="{{ url }}">{% if image %}<img width="700" height="933" src="{{ image | image_url: width: 700 }}" alt="" loading="lazy">{% elsif fallback != blank %}<img width="700" height="933" src="{{ fallback | asset_url }}" alt="" loading="lazy">{% endif %}<div><h3>{{ title }}</h3><span>{{ sub }} {% render 'icon', name: 'arrow' %}</span></div></a>

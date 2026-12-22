@@ -1,0 +1,10 @@
+{
+  "sections": {
+    "main-cart-0": {
+      "type": "main-cart"
+    }
+  },
+  "order": [
+    "main-cart-0"
+  ]
+}

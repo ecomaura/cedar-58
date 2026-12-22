@@ -1,0 +1,69 @@
+<section class="hero" aria-label="Featured"><div class="slides">{% for b in section.blocks %}<div class="slide{% if forloop.first %} on{% endif %}" {{ b.shopify_attributes }}>
+<div class="ph hero-photo">{% if b.settings.image %}{{ b.settings.image | image_url: width: 2000 | image_tag: class: 'hero-bg', widths: '750,1200,2000', sizes: '100vw' }}{% elsif b.settings.image_url != blank %}<img width="2000" height="1333" class="hero-bg" src="{{ b.settings.image_url }}" alt="">{% endif %}</div>
+<div class="wrap"><div><h1><span style="--i:0">{{ b.settings.line1 }}</span><span style="--i:1">{{ b.settings.line2 }}</span><em style="--i:2">{{ b.settings.accent }}</em></h1><p style="--i:3">{{ b.settings.text }}</p><a class="btn" style="--i:4" href="{{ b.settings.link | default: routes.all_products_collection_url }}">{{ b.settings.button }} {% render 'icon', name: 'arrow' %}</a></div></div></div>{% endfor %}</div>
+{% if section.blocks.size > 1 %}<div class="hc"><div class="wrap"><span class="cnt"></span><div class="dots"></div><div class="arr"><button class="prev" aria-label="Previous slide">{% render 'icon', name: 'prev' %}</button><button class="next" aria-label="Next slide">{% render 'icon', name: 'arrow' %}</button></div></div></div>{% endif %}</section>
+{% schema %}
+{
+ "name": "Hero",
+ "settings": [],
+ "max_blocks": 5,
+ "presets": [
+  {
+   "name": "Hero"
+  }
+ ],
+ "blocks": [
+  {
+   "type": "slide",
+   "name": "Slide",
+   "settings": [
+    {
+     "type": "image_picker",
+     "id": "image",
+     "label": "Image"
+    },
+    {
+     "type": "text",
+     "id": "image_url",
+     "label": "Fallback image URL"
+    },
+    {
+     "type": "text",
+     "id": "line1",
+     "label": "Line1",
+     "default": "Streetwear"
+    },
+    {
+     "type": "text",
+     "id": "line2",
+     "label": "Line2",
+     "default": "with a"
+    },
+    {
+     "type": "text",
+     "id": "accent",
+     "label": "Accent",
+     "default": "Purpose"
+    },
+    {
+     "type": "text",
+     "id": "text",
+     "label": "Text",
+     "default": "Minimal tees. Maximum mindset."
+    },
+    {
+     "type": "text",
+     "id": "button",
+     "label": "Button",
+     "default": "Shop collections"
+    },
+    {
+     "type": "text",
+     "id": "link",
+     "label": "Link"
+    }
+   ]
+  }
+ ]
+}
+{% endschema %}

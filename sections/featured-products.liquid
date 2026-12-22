@@ -1,0 +1,42 @@
+<section class="sec"><div class="wrap"><div class="sh"><h2>{{ section.settings.title }}</h2><a class="lk" href="{{ routes.all_products_collection_url }}">View all {% render 'icon', name: 'arrow' %}</a></div>
+{% assign c = collections[section.settings.handle] %}{% if c.products_count == 0 or c == blank %}{% assign c = collections.all %}{% endif %}
+<div class="{% if section.settings.slider %}track{% else %}grid{% endif %}">{% for product in c.products limit: section.settings.limit %}{% render 'product-card', product: product %}{% endfor %}</div></div></section>
+{% schema %}
+{
+ "name": "Featured products",
+ "settings": [
+  {
+   "type": "text",
+   "id": "title",
+   "label": "Title",
+   "default": "Featured drops"
+  },
+  {
+   "type": "text",
+   "id": "handle",
+   "label": "Collection handle",
+   "default": "featured"
+  },
+  {
+   "type": "range",
+   "id": "limit",
+   "label": "Products",
+   "min": 2,
+   "max": 12,
+   "step": 1,
+   "default": 4
+  },
+  {
+   "type": "checkbox",
+   "id": "slider",
+   "label": "Show as slider",
+   "default": false
+  }
+ ],
+ "presets": [
+  {
+   "name": "Featured products"
+  }
+ ]
+}
+{% endschema %}

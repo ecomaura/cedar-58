@@ -1,0 +1,38 @@
+{
+  "sections": {
+    "contact-form-0": {
+      "type": "contact-form",
+      "blocks": {
+        "b0": {
+          "type": "faq",
+          "settings": {
+            "q": "How long does delivery take?",
+            "a": "<p>Orders usually ship in 4 to 7 days.</p>"
+          }
+        },
+        "b1": {
+          "type": "faq",
+          "settings": {
+            "q": "Is shipping free?",
+            "a": "<p>Yes above ₹999. Otherwise ₹79.</p>"
+          }
+        },
+        "b2": {
+          "type": "faq",
+          "settings": {
+            "q": "Can I return a tee?",
+            "a": "<p>Please contact us about returns.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "b0",
+        "b1",
+        "b2"
+      ]
+    }
+  },
+  "order": [
+    "contact-form-0"
+  ]
+}

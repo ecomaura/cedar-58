@@ -1,0 +1,26 @@
+[
+  {
+    "name": "theme_info",
+    "theme_name": "CEDAR-58",
+    "theme_version": "1.0.0",
+    "theme_author": "CEDAR-58",
+    "theme_documentation_url": "https://github.com/ecomaura/cedar-58",
+    "theme_support_url": "https://github.com/ecomaura/cedar-58/issues"
+  },
+  {
+    "name": "Store",
+    "settings": [
+      {
+        "type": "image_picker",
+        "id": "favicon",
+        "label": "Favicon"
+      },
+      {
+        "type": "number",
+        "id": "free_shipping_threshold",
+        "label": "Free shipping threshold (store currency)",
+        "default": 999
+      }
+    ]
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "sections": {
+    "main-blog-0": {
+      "type": "main-blog"
+    }
+  },
+  "order": [
+    "main-blog-0"
+  ]
+}

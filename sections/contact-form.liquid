@@ -1,0 +1,46 @@
+<section class="ph-h"><div class="wrap"><h1>{{ page.title }}</h1><p>Questions about an order or a design? Write to us.</p></div></section><section class="sec"><div class="wrap ct"><ul class="ci2">{% if section.settings.email != blank %}<li>{% render 'icon', name: 'mail' %}<div><b>Email</b><br>{{ section.settings.email }}</div></li>{% endif %}{% if section.settings.phone != blank %}<li>{% render 'icon', name: 'phone' %}<div><b>Phone</b><br>{{ section.settings.phone }}</div></li>{% endif %}<li>{% render 'icon', name: 'pin' %}<div><b>Studio</b><br>{{ section.settings.address }}</div></li></ul>
+<div class="box">{% form 'contact' %}{% if form.posted_successfully? %}<p class="msg">Message sent.</p>{% endif %}{{ form.errors | default_errors }}<div class="fr"><div class="fr two"><label class="f">Name<input name="contact[name]" required autocomplete="name"></label><label class="f">Email<input type="email" name="contact[email]" required autocomplete="email"></label></div><label class="f">Message<textarea name="contact[body]" required></textarea></label><button class="btn dk">Send message {% render 'icon', name: 'arrow' %}</button></div>{% endform %}</div></div></section>
+<section class="sec" id="faq" style="padding-top:0"><div class="wrap" style="max-width:800px"><h2>FAQ</h2><div class="acc">{% for b in section.blocks %}<details {{ b.shopify_attributes }}><summary>{{ b.settings.q }}</summary><div class="bd2">{{ b.settings.a }}</div></details>{% endfor %}</div></div></section>
+{% schema %}
+{
+ "name": "Contact form",
+ "settings": [
+  {
+   "type": "text",
+   "id": "email",
+   "label": "Email"
+  },
+  {
+   "type": "text",
+   "id": "phone",
+   "label": "Phone"
+  },
+  {
+   "type": "text",
+   "id": "address",
+   "label": "Address",
+   "default": "Jaipur, Rajasthan, India"
+  }
+ ],
+ "blocks": [
+  {
+   "type": "faq",
+   "name": "FAQ",
+   "settings": [
+    {
+     "type": "text",
+     "id": "q",
+     "label": "Question",
+     "default": "Question"
+    },
+    {
+     "type": "richtext",
+     "id": "a",
+     "label": "Answer",
+     "default": "<p>Answer</p>"
+    }
+   ]
+  }
+ ]
+}
+{% endschema %}

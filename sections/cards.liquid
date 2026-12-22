@@ -1,0 +1,45 @@
+{% if section.blocks.size > 0 %}<section class="sec{% if section.settings.dark %} dark{% endif %}"><div class="wrap"><div class="sh"><h2>{{ section.settings.title }}</h2></div><div class="{% if section.settings.dark %}steps{% else %}vals{% endif %}">{% for b in section.blocks %}<div class="{% if section.settings.dark %}step{% else %}val{% endif %}" {{ b.shopify_attributes }}><h3>{{ b.settings.title }}</h3><p>{{ b.settings.text }}</p></div>{% endfor %}</div></div></section>{% endif %}
+{% schema %}
+{
+ "name": "Cards",
+ "settings": [
+  {
+   "type": "text",
+   "id": "title",
+   "label": "Title",
+   "default": "How it works"
+  },
+  {
+   "type": "checkbox",
+   "id": "dark",
+   "label": "Dark numbered steps",
+   "default": false
+  }
+ ],
+ "presets": [
+  {
+   "name": "Cards"
+  }
+ ],
+ "blocks": [
+  {
+   "type": "card",
+   "name": "Card",
+   "settings": [
+    {
+     "type": "text",
+     "id": "title",
+     "label": "Title",
+     "default": "Title"
+    },
+    {
+     "type": "textarea",
+     "id": "text",
+     "label": "Text",
+     "default": "Text"
+    }
+   ]
+  }
+ ]
+}
+{% endschema %}

@@ -1,0 +1,12 @@
+<section class="news"><div class="wrap"><div><h2>Join the list</h2><p>First access to every drop. No spam.</p></div><div>{% form 'customer', class: 'nf' %}{% if form.posted_successfully? %}<p class="msg">You're on the list.</p>{% endif %}{{ form.errors | default_errors }}<input type="hidden" name="contact[tags]" value="newsletter"><label class="sr" for="nl-{{ section.id }}">Email</label><input id="nl-{{ section.id }}" type="email" name="contact[email]" required placeholder="Your email"><button class="btn dk">Subscribe</button>{% endform %}</div></div></section>
+{% schema %}
+{
+ "name": "Newsletter",
+ "settings": [],
+ "presets": [
+  {
+   "name": "Newsletter"
+  }
+ ]
+}
+{% endschema %}

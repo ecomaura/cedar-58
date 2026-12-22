@@ -1,0 +1,7 @@
+<section class="ph-h"><div class="wrap"><h1>Collections</h1><p>Pick a mood. Find your tee.</p></div></section><section class="sec"><div class="wrap"><div class="cols">{% for c in collections %}{% unless c.handle == 'frontpage' or c.handle == 'featured' or c.handle == 'all' %}{% assign img = c.image | default: c.products.first.featured_image %}{% render 'collection-card', url: c.url, image: img, title: c.title, sub: 'Shop now' %}{% endunless %}{% endfor %}</div></div></section>
+{% schema %}
+{
+ "name": "Main list collections",
+ "settings": []
+}
+{% endschema %}

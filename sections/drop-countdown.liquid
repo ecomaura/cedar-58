@@ -1,0 +1,14 @@
+<section class="ph-h"><div class="wrap"><h1>Limited <span class="mk">Drops</span></h1><p>Small runs. No restocks.</p>{% if section.settings.end != blank %}<div class="cd" data-end="{{ section.settings.end }}"><div><b>00</b><span>Days</span></div><div><b>00</b><span>Hrs</span></div><div><b>00</b><span>Min</span></div><div><b>00</b><span>Sec</span></div></div>{% endif %}</div></section>
+{% schema %}
+{
+ "name": "Drop countdown",
+ "settings": [
+  {
+   "type": "text",
+   "id": "end",
+   "label": "Drop closes (e.g. 2027-01-31T23:59:59+05:30)",
+   "default": "2027-01-31T23:59:59+05:30"
+  }
+ ]
+}
+{% endschema %}

@@ -1,0 +1,42 @@
+<section class="sec" style="padding-top:20px"><div class="wrap"><div class="pd" data-product>
+<div><div class="gal">{% if product.featured_media %}{{ product.featured_media | image_url: width: 1200 | image_tag: id: 'main-img', alt: product.title }}{% endif %}</div>
+{% if product.images.size > 1 %}<div class="thumbs">{% for i in product.images %}<button data-thumb="{{ i | image_url: width: 1200 }}" aria-label="Image {{ forloop.index }}"><img width="64" height="80" src="{{ i | image_url: width: 160 }}" alt=""></button>{% endfor %}</div>{% endif %}</div>
+<div class="pi"><h1>{{ product.title }}</h1>{% assign v = product.selected_or_first_available_variant %}
+<div class="pr" id="price">{{ v.price | money }}{% if v.compare_at_price > v.price %}<s>{{ v.compare_at_price | money }}</s>{% endif %}</div>
+<div class="d rte">{{ product.description }}</div>
+{% form 'product', product, id: 'pf' %}
+<input type="hidden" name="id" value="{{ v.id }}">
+{% unless product.has_only_default_variant %}{% for o in product.options_with_values %}<div class="lb">{{ o.name }}</div><div class="sz opt" data-opt="{{ forloop.index0 }}">{% for val in o.values %}<label><input type="radio" name="o{{ o.position }}" value="{{ val | escape }}"{% if o.selected_value == val %} checked{% endif %}><span>{{ val }}</span></label>{% endfor %}</div>{% endfor %}{% endunless %}
+<div class="buy"><div class="qt"><button type="button" data-step="-1" aria-label="Decrease">{% render 'icon', name: 'minus' %}</button><input type="hidden" name="quantity" value="1"><b id="qv">1</b><button type="button" data-step="1" aria-label="Increase">{% render 'icon', name: 'plus' %}</button></div>
+<button class="btn dk" name="add" id="atc"{% unless v.available %} disabled{% endunless %}>{% if v.available %}Add to cart{% else %}Sold out{% endif %}</button><button type="button" class="btn" id="bn"{% unless v.available %} disabled{% endunless %}>Buy now</button></div>
+{% endform %}
+<script type="application/json" id="variants">{{ product.variants | json }}</script>
+<div class="acc">{% for b in section.blocks %}<details {{ b.shopify_attributes }}><summary>{{ b.settings.title }}</summary><div class="bd2">{{ b.settings.text }}</div></details>{% endfor %}
+<details><summary>Size guide</summary><div class="bd2"><table><tr><th>Size</th><th>Chest (in)</th><th>Length (in)</th></tr>{% assign rows = 'S,38,27|M,40,28|L,42,29|XL,44,30|XXL,46,31' | split: '|' %}{% for r in rows %}{% assign c = r | split: ',' %}<tr><td>{{ c[0] }}</td><td>{{ c[1] }}</td><td>{{ c[2] }}</td></tr>{% endfor %}</table></div></details></div>
+</div></div></div></section>
+{% schema %}
+{
+ "name": "Main product",
+ "settings": [],
+ "blocks": [
+  {
+   "type": "tab",
+   "name": "Accordion",
+   "settings": [
+    {
+     "type": "text",
+     "id": "title",
+     "label": "Title",
+     "default": "Details"
+    },
+    {
+     "type": "richtext",
+     "id": "text",
+     "label": "Text",
+     "default": "<p>Printed on demand.</p>"
+    }
+   ]
+  }
+ ]
+}
+{% endschema %}

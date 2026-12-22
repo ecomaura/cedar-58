@@ -1,0 +1,19 @@
+{
+  "sections": {
+    "drop-countdown-0": {
+      "type": "drop-countdown"
+    },
+    "featured-products-1": {
+      "type": "featured-products",
+      "settings": {
+        "title": "This drop",
+        "handle": "drops",
+        "limit": 12
+      }
+    }
+  },
+  "order": [
+    "drop-countdown-0",
+    "featured-products-1"
+  ]
+}

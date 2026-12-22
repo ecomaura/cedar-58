@@ -1,0 +1,213 @@
+{
+  "sections": {
+    "hero-0": {
+      "type": "hero",
+      "blocks": {
+        "b0": {
+          "type": "slide",
+          "settings": {
+            "image_url": "https://images.pexels.com/photos/37014370/pexels-photo-37014370.jpeg?auto=compress&cs=tinysrgb&w=2000",
+            "line1": "Streetwear",
+            "line2": "with a",
+            "accent": "Purpose",
+            "text": "Minimal tees. Maximum mindset.",
+            "button": "Shop collections",
+            "link": "/collections"
+          }
+        },
+        "b1": {
+          "type": "slide",
+          "settings": {
+            "image_url": "https://images.pexels.com/photos/28994265/pexels-photo-28994265.jpeg?auto=compress&cs=tinysrgb&w=2000",
+            "line1": "Discipline",
+            "line2": "over",
+            "accent": "Motivation",
+            "text": "Graphics that keep you honest on the days you do not feel like it.",
+            "button": "Shop motivation",
+            "link": "/collections/motivation"
+          }
+        },
+        "b2": {
+          "type": "slide",
+          "settings": {
+            "image_url": "https://images.pexels.com/photos/33755033/pexels-photo-33755033.jpeg?auto=compress&cs=tinysrgb&w=2000",
+            "line1": "Limited",
+            "line2": "drops. No",
+            "accent": "Restocks",
+            "text": "Once a design sells out, it is gone for good.",
+            "button": "See the drops",
+            "link": "/pages/drops"
+          }
+        }
+      },
+      "block_order": [
+        "b0",
+        "b1",
+        "b2"
+      ]
+    },
+    "trust-bar-1": {
+      "type": "trust-bar",
+      "blocks": {
+        "b0": {
+          "type": "item",
+          "settings": {
+            "icon": "tee",
+            "text": "Print on demand"
+          }
+        },
+        "b1": {
+          "type": "item",
+          "settings": {
+            "icon": "leaf",
+            "text": "Premium fabric"
+          }
+        },
+        "b2": {
+          "type": "item",
+          "settings": {
+            "icon": "truck",
+            "text": "Free shipping ₹999+"
+          }
+        },
+        "b3": {
+          "type": "item",
+          "settings": {
+            "icon": "inf",
+            "text": "Limited drops"
+          }
+        }
+      },
+      "block_order": [
+        "b0",
+        "b1",
+        "b2",
+        "b3"
+      ]
+    },
+    "featured-products-2": {
+      "type": "featured-products",
+      "settings": {
+        "title": "Featured drops",
+        "handle": "featured",
+        "limit": 4
+      }
+    },
+    "collection-tiles-3": {
+      "type": "collection-tiles",
+      "blocks": {
+        "b0": {
+          "type": "tile",
+          "settings": {
+            "handle": "motivation",
+            "title": "Motivation",
+            "sub": "Words to work by",
+            "fallback": "p12.jpg"
+          }
+        },
+        "b1": {
+          "type": "tile",
+          "settings": {
+            "handle": "drops",
+            "title": "Limited Drops",
+            "sub": "Gone when gone",
+            "fallback": "p04.jpg"
+          }
+        },
+        "b2": {
+          "type": "tile",
+          "settings": {
+            "handle": "minimal",
+            "title": "Minimal",
+            "sub": "Quiet, sharp, clean",
+            "fallback": "p16.jpg"
+          }
+        },
+        "b3": {
+          "type": "tile",
+          "settings": {
+            "handle": "attitude",
+            "title": "Attitude",
+            "sub": "Say it with a tee",
+            "fallback": "p06.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "b0",
+        "b1",
+        "b2",
+        "b3"
+      ]
+    },
+    "marquee-4": {
+      "type": "marquee"
+    },
+    "featured-products-5": {
+      "type": "featured-products",
+      "settings": {
+        "title": "New arrivals",
+        "handle": "new-arrivals",
+        "limit": 8,
+        "slider": true
+      }
+    },
+    "image-with-text-6": {
+      "type": "image-with-text",
+      "settings": {
+        "image_url": "https://images.pexels.com/photos/18584221/pexels-photo-18584221.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "text": "<p>CEDAR-58 makes tees for people who keep showing up. Every print is a reminder: stay consistent, stay hungry, keep building.</p>",
+        "link": "/pages/story"
+      }
+    },
+    "cards-7": {
+      "type": "cards",
+      "settings": {
+        "title": "How it works",
+        "dark": true
+      },
+      "blocks": {
+        "b0": {
+          "type": "card",
+          "settings": {
+            "title": "Pick your tee",
+            "text": "Choose a design and your size."
+          }
+        },
+        "b1": {
+          "type": "card",
+          "settings": {
+            "title": "We print it",
+            "text": "Your order is printed on demand, just for you."
+          }
+        },
+        "b2": {
+          "type": "card",
+          "settings": {
+            "title": "It ships to you",
+            "text": "Delivered to your door. Free above ₹999."
+          }
+        }
+      },
+      "block_order": [
+        "b0",
+        "b1",
+        "b2"
+      ]
+    },
+    "newsletter-8": {
+      "type": "newsletter"
+    }
+  },
+  "order": [
+    "hero-0",
+    "trust-bar-1",
+    "featured-products-2",
+    "collection-tiles-3",
+    "marquee-4",
+    "featured-products-5",
+    "image-with-text-6",
+    "cards-7",
+    "newsletter-8"
+  ]
+}

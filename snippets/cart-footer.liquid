@@ -1,0 +1,4 @@
+{% if cart.item_count > 0 %}<div class="cf">
+{% assign free = settings.free_shipping_threshold | times: 100 %}{% if free > 0 %}{% assign left = free | minus: cart.total_price %}{% assign pct = cart.total_price | times: 100 | divided_by: free | at_most: 100 %}<div class="ship">{% if left > 0 %}Add {{ left | money }} more for free shipping{% else %}You unlocked free shipping{% endif %}</div><div class="pg"><i style="width:{{ pct }}%"></i></div>{% endif %}
+<div class="tot"><span>Subtotal</span><span>{{ cart.total_price | money }}</span></div>
+<form action="{{ routes.cart_url }}" method="post"><button class="btn dk w" name="checkout">Checkout {% render 'icon', name: 'arrow' %}</button></form></div>{% endif %}

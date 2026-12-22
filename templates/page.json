@@ -1,0 +1,10 @@
+{
+  "sections": {
+    "main-page-0": {
+      "type": "main-page"
+    }
+  },
+  "order": [
+    "main-page-0"
+  ]
+}
