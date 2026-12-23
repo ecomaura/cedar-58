@@ -3,7 +3,7 @@
 <header class="hd" id="hd"><div class="wrap hd-in">
 <button class="ib nav-t" data-open="nav" aria-label="Open menu">{% render 'icon', name: 'menu' %}</button>
 <a class="logo" href="{{ routes.root_url }}"><img src="{{ logo }}" width="60" height="60" alt="{{ shop.name | escape }}"></a>
-<nav class="nav" aria-label="Main"><div class="nav-top"><img class="nl" src="{{ logo }}" width="60" height="60" alt=""><button class="ib nav-x" data-close aria-label="Close menu">{% render 'icon', name: 'x' %}</button></div>{% assign m = section.settings.menu %}{% if m != blank and m.links.size > 0 %}{% for l in m.links %}<a href="{{ l.url }}"{% if l.active %} class="on"{% endif %}>{{ l.title }}</a>{% endfor %}{% else %}<a href="{{ routes.all_products_collection_url }}">Shop</a><a href="{{ routes.collections_url }}">Collections</a><a href="/pages/drops">Drops</a><a href="/pages/story">Our Story</a><a href="/pages/contact">Contact</a>{% endif %}</nav>
+<nav class="nav" aria-label="Main"><div class="nav-top"><img class="nl" src="{{ logo }}" width="60" height="60" alt=""><button class="ib nav-x" data-close aria-label="Close menu">{% render 'icon', name: 'x' %}</button></div>{% assign m = section.settings.menu %}{% if m != blank and m.links.size > 0 %}{% for l in m.links %}{% if l.links.size > 0 %}<div class="nav-d"><a href="{{ l.url }}"{% if l.active or l.child_active %} class="on"{% endif %}>{{ l.title }} <span aria-hidden="true">▾</span></a><div class="sub">{% for c in l.links %}<a href="{{ c.url }}"{% if c.active %} class="on"{% endif %}>{{ c.title }}</a>{% endfor %}</div></div>{% else %}<a href="{{ l.url }}"{% if l.active %} class="on"{% endif %}>{{ l.title }}</a>{% endif %}{% endfor %}{% else %}<a href="{{ routes.all_products_collection_url }}">Shop</a><a href="{{ routes.collections_url }}">Collections</a><a href="/pages/drops">Drops</a><a href="/pages/story">Our Story</a><a href="/pages/contact">Contact</a>{% endif %}</nav>
 <div class="acts"><a class="ib" href="{{ routes.search_url }}" aria-label="Search">{% render 'icon', name: 'search' %}</a><a class="ib hide-m" href="/pages/wishlist" aria-label="Wishlist">{% render 'icon', name: 'heart' %}</a>{% if shop.customer_accounts_enabled %}<a class="ib hide-m" href="{{ routes.account_url }}" aria-label="Account">{% render 'icon', name: 'user' %}</a>{% endif %}<a class="ib" href="{{ routes.cart_url }}" data-open="cart" aria-label="Cart">{% render 'icon', name: 'bag' %}<span class="bd"{% if cart.item_count == 0 %} hidden{% endif %}>{{ cart.item_count }}</span></a></div>
 </div></header>
 {% schema %}
@@ -24,7 +24,8 @@
   {
    "type": "link_list",
    "id": "menu",
-   "label": "Menu (blank uses built-in links)"
+   "label": "Menu (blank uses built-in links)",
+   "default": "main-menu"
   }
  ]
 }

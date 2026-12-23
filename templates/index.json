@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "hero-0": {
@@ -6,37 +15,37 @@
         "b0": {
           "type": "slide",
           "settings": {
-            "image_url": "https://images.pexels.com/photos/37014370/pexels-photo-37014370.jpeg?auto=compress&cs=tinysrgb&w=2000",
-            "line1": "Streetwear",
-            "line2": "with a",
-            "accent": "Purpose",
-            "text": "Minimal tees. Maximum mindset.",
-            "button": "Shop collections",
-            "link": "/collections"
+            "line1": "All over",
+            "line2": "prints. Full",
+            "accent": "Attitude",
+            "text": "Mandala, Persian, tribal and geometric prints.",
+            "button": "Shop all over prints",
+            "link": "/collections/all-over-prints",
+            "image": "shopify://shop_images/Red-Persian-Medallion-Print-Tshirt.jpg"
           }
         },
         "b1": {
           "type": "slide",
           "settings": {
-            "image_url": "https://images.pexels.com/photos/28994265/pexels-photo-28994265.jpeg?auto=compress&cs=tinysrgb&w=2000",
             "line1": "Discipline",
             "line2": "over",
             "accent": "Motivation",
             "text": "Graphics that keep you honest on the days you do not feel like it.",
-            "button": "Shop motivation",
-            "link": "/collections/motivation"
+            "button": "Shop slogans",
+            "link": "/collections/motivational-slogans",
+            "image": "shopify://shop_images/Stay-Ruthless-Graphic-Tee.jpg"
           }
         },
         "b2": {
           "type": "slide",
           "settings": {
-            "image_url": "https://images.pexels.com/photos/33755033/pexels-photo-33755033.jpeg?auto=compress&cs=tinysrgb&w=2000",
-            "line1": "Limited",
-            "line2": "drops. No",
-            "accent": "Restocks",
-            "text": "Once a design sells out, it is gone for good.",
-            "button": "See the drops",
-            "link": "/pages/drops"
+            "line1": "Jumbo",
+            "line2": "prints. Big",
+            "accent": "Statement",
+            "text": "Large graphics made to be seen.",
+            "button": "Shop jumbo prints",
+            "link": "/collections/jumbo-prints",
+            "image": "shopify://shop_images/Beast-Neon-Green-Graphic-Tee.jpg"
           }
         }
       },
@@ -44,7 +53,8 @@
         "b0",
         "b1",
         "b2"
-      ]
+      ],
+      "settings": {}
     },
     "trust-bar-1": {
       "type": "trust-bar",
@@ -83,14 +93,15 @@
         "b1",
         "b2",
         "b3"
-      ]
+      ],
+      "settings": {}
     },
     "featured-products-2": {
       "type": "featured-products",
       "settings": {
-        "title": "Featured drops",
-        "handle": "featured",
-        "limit": 4
+        "title": "Jumbo prints",
+        "handle": "jumbo-prints",
+        "limit": 8
       }
     },
     "collection-tiles-3": {
@@ -99,55 +110,49 @@
         "b0": {
           "type": "tile",
           "settings": {
-            "handle": "motivation",
-            "title": "Motivation",
+            "handle": "motivational-slogans",
+            "title": "Motivational Slogans",
             "sub": "Words to work by",
-            "fallback": "p12.jpg"
+            "image": "shopify://shop_images/risk-is-better-than-regret-tee.jpg"
           }
         },
         "b1": {
           "type": "tile",
           "settings": {
-            "handle": "drops",
-            "title": "Limited Drops",
-            "sub": "Gone when gone",
-            "fallback": "p04.jpg"
+            "handle": "jumbo-prints",
+            "title": "Jumbo Prints",
+            "sub": "Big and bold",
+            "image": "shopify://shop_images/Only-One-Graphic-Tee.jpg"
           }
         },
         "b2": {
           "type": "tile",
           "settings": {
-            "handle": "minimal",
-            "title": "Minimal",
-            "sub": "Quiet, sharp, clean",
-            "fallback": "p16.jpg"
-          }
-        },
-        "b3": {
-          "type": "tile",
-          "settings": {
-            "handle": "attitude",
-            "title": "Attitude",
-            "sub": "Say it with a tee",
-            "fallback": "p06.jpg"
+            "handle": "all-over-prints",
+            "title": "All Over Prints",
+            "sub": "Pattern from edge to edge",
+            "image": "shopify://shop_images/Teal-Geometric-Triangle-Print-Tshirt.jpg"
           }
         }
       },
       "block_order": [
-        "b0",
-        "b1",
         "b2",
-        "b3"
-      ]
+        "b1",
+        "b0"
+      ],
+      "settings": {
+        "title": "Shop by collection"
+      }
     },
     "marquee-4": {
-      "type": "marquee"
+      "type": "marquee",
+      "settings": {}
     },
     "featured-products-5": {
       "type": "featured-products",
       "settings": {
-        "title": "New arrivals",
-        "handle": "new-arrivals",
+        "title": "Motivational slogans",
+        "handle": "motivational-slogans",
         "limit": 8,
         "slider": true
       }
@@ -155,17 +160,13 @@
     "image-with-text-6": {
       "type": "image-with-text",
       "settings": {
-        "image_url": "https://images.pexels.com/photos/18584221/pexels-photo-18584221.jpeg?auto=compress&cs=tinysrgb&w=1200",
         "text": "<p>CEDAR-58 makes tees for people who keep showing up. Every print is a reminder: stay consistent, stay hungry, keep building.</p>",
-        "link": "/pages/story"
+        "link": "/pages/story",
+        "image": "shopify://shop_images/act-my-age-tee.jpg"
       }
     },
     "cards-7": {
       "type": "cards",
-      "settings": {
-        "title": "How it works",
-        "dark": true
-      },
       "blocks": {
         "b0": {
           "type": "card",
@@ -193,18 +194,32 @@
         "b0",
         "b1",
         "b2"
-      ]
+      ],
+      "settings": {
+        "title": "How it works",
+        "dark": true
+      }
     },
     "newsletter-8": {
-      "type": "newsletter"
+      "type": "newsletter",
+      "settings": {}
+    },
+    "featured-all-over": {
+      "type": "featured-products",
+      "settings": {
+        "title": "All over prints",
+        "handle": "all-over-prints",
+        "limit": 8
+      }
     }
   },
   "order": [
     "hero-0",
     "trust-bar-1",
-    "featured-products-2",
     "collection-tiles-3",
+    "featured-all-over",
     "marquee-4",
+    "featured-products-2",
     "featured-products-5",
     "image-with-text-6",
     "cards-7",
