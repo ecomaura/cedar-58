@@ -13,8 +13,8 @@
         "b1": {
           "type": "faq",
           "settings": {
-            "q": "Is shipping free?",
-            "a": "<p>Yes above ₹999. Otherwise ₹79.</p>"
+            "q": "How much is shipping?",
+            "a": "<p>A flat ₹79 per order.</p>"
           }
         },
         "b2": {

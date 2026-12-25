@@ -14,12 +14,6 @@
         "type": "image_picker",
         "id": "favicon",
         "label": "Favicon"
-      },
-      {
-        "type": "number",
-        "id": "free_shipping_threshold",
-        "label": "Free shipping threshold (store currency)",
-        "default": 999
       }
     ]
   }

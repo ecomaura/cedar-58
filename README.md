@@ -7,5 +7,5 @@ Shopify admin > Online Store > Themes > Add theme > Connect from GitHub > `ecoma
 1. Add products in Shopify admin and check inventory and tax settings.
 2. Create automated collections by product tag, with these handles: `motivation`, `drops`, `minimal`, `attitude`, `featured`. Add `new-arrivals` (tag `New`).
 3. Create pages and pick the matching theme template: `drops`, `story`, `contact`, `wishlist`.
-4. Set shipping rates (free above ₹999, otherwise ₹79), payments, and your policies.
+4. Set shipping rates (flat ₹79), payments, and your policies.
 5. In the theme editor add contact email, phone and social links.

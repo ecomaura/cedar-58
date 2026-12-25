@@ -77,7 +77,7 @@
           "type": "item",
           "settings": {
             "icon": "truck",
-            "text": "Free shipping ₹999+"
+            "text": "Flat ₹79 shipping"
           }
         },
         "b3": {
@@ -186,7 +186,7 @@
           "type": "card",
           "settings": {
             "title": "It ships to you",
-            "text": "Delivered to your door. Free above ₹999."
+            "text": "Delivered to your door. ₹79 flat shipping."
           }
         }
       },
